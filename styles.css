@@ -166,9 +166,7 @@ html[data-theme="dark"] .theme-toggle:focus-visible {
 .story-intro,
 .rating-copy,
 .rating-note,
-.story-author,
-.rating-status,
-.stat-label {
+.story-author {
   color: var(--muted);
 }
 
@@ -348,73 +346,14 @@ html[data-theme="dark"] .rating-card {
   margin-inline: auto;
 }
 
-.star-rating {
-  display: flex;
-  justify-content: center;
-  gap: 0.4rem;
-  margin: 1.25rem 0 0.9rem;
-}
-
-.star {
-  border: 0;
-  background: transparent;
-  padding: 0;
-  font-size: 2.6rem;
-  line-height: 1;
-  cursor: pointer;
-  color: #c7bdad;
-  transform-origin: center;
-  transition: color 180ms ease, transform 180ms ease, text-shadow 180ms ease;
-}
-
-.star:hover,
-.star:focus-visible {
-  transform: translateY(-2px) scale(1.04);
-  outline: none;
-}
-
-.star.active,
-.star.preview {
-  color: #b48a46;
-  text-shadow: 0 8px 20px rgba(180, 138, 70, 0.2);
-}
-
-.rating-status {
-  min-height: 1.5rem;
-  margin: 0 0 1.25rem;
-  font-size: 0.98rem;
-  text-align: center;
-}
-
-.rating-stats {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem;
-  max-width: 22rem;
-  margin: 0 auto 1.2rem;
-}
-
-.stat-box {
-  padding: 1rem;
-  border-radius: 12px;
-  background: var(--panel-strong);
-  border: 1px solid rgba(95, 76, 47, 0.08);
-}
-
-html[data-theme="dark"] .stat-box {
-  background: rgba(38, 42, 50, 0.96);
-  border-color: rgba(234, 211, 161, 0.08);
-}
-
-.stat-label {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-size: 0.86rem;
-}
-
-.stat-box strong {
-  font-size: 1.8rem;
+.contact-handle {
+  margin: 0 0 1.2rem;
   color: var(--accent-deep);
+  text-align: center;
+  font-family: "Cormorant Garamond", "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 .secondary-button {
@@ -429,6 +368,11 @@ html[data-theme="dark"] .stat-box {
   font: inherit;
   cursor: pointer;
   transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.contact-button {
+  text-decoration: none;
+  text-align: center;
 }
 
 .secondary-button:hover,
@@ -503,10 +447,6 @@ html[data-theme="dark"] .secondary-button:focus-visible {
     line-height: 1.78;
   }
 
-  .star {
-    font-size: 2.3rem;
-  }
-
   .chapter-list {
     justify-content: flex-start;
   }
@@ -517,7 +457,7 @@ html[data-theme="dark"] .secondary-button:focus-visible {
   .rating-card h2,
   .rating-copy,
   .rating-note,
-  .rating-status {
+  .contact-handle {
     text-align: left;
   }
 
@@ -527,10 +467,6 @@ html[data-theme="dark"] .secondary-button:focus-visible {
 
   .hero-copy {
     margin-inline: 0;
-  }
-
-  .rating-stats {
-    max-width: none;
   }
 
   .secondary-button {
